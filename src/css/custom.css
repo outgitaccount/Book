@@ -1,0 +1,69 @@
+/**
+ * Global CSS overrides for Docusaurus
+ */
+
+/* Light mode (optional modern palette) */
+:root {
+  --ifm-color-primary: #3bb3ff;             /* Neon blue accent */
+  --ifm-color-primary-dark: #1e9df5;
+  --ifm-color-primary-darker: #198fdc;
+  --ifm-color-primary-darkest: #1272ad;
+  --ifm-color-primary-light: #66c4ff;
+  --ifm-color-primary-lighter: #80ceff;
+  --ifm-color-primary-lightest: #a8deff;
+
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.08);
+
+  --ifm-background-color: #ffffff;
+  --ifm-font-color-base: #1a1a1a;
+}
+
+/* Dark mode – full redesign */
+[data-theme='dark'] {
+  --ifm-background-color: #0d1117;          /* GitHub dark base */
+  --ifm-navbar-background-color: #0f141a;
+  --ifm-footer-background-color: #0f141a;
+
+  --ifm-font-color-base: #e6edf3;           /* High readability */
+  --ifm-heading-color: #ffffff;
+
+  /* Primary accent: neon cyan */
+  --ifm-color-primary: #3bdfff;
+  --ifm-color-primary-dark: #12c9e6;
+  --ifm-color-primary-darker: #0fb3cc;
+  --ifm-color-primary-darkest: #0b8da0;
+  --ifm-color-primary-light: #63e7ff;
+  --ifm-color-primary-lighter: #89efff;
+  --ifm-color-primary-lightest: #b5f7ff;
+
+  /* Code block and highlight styling */
+  --docusaurus-highlighted-code-line-bg: rgba(59, 223, 255, 0.12);
+
+  /* Border + surface colors */
+  --ifm-color-emphasis-200: #1c2128;
+  --ifm-color-emphasis-300: #30363d;
+  --ifm-color-emphasis-400: #454c55;
+}
+
+/* Custom ::selection for both modes */
+::selection {
+  background: var(--ifm-color-primary);
+  color: #000;
+}
+
+/* Optional: better code block styles */
+code {
+  border-radius: 6px;
+  padding: 3px 6px;
+}
+
+/* Optional: improve sidebar dark mode */
+[data-theme='dark'] .menu__link {
+  color: #c9d1d9;
+}
+
+[data-theme='dark'] .menu__link--active {
+  color: var(--ifm-color-primary);
+}
+

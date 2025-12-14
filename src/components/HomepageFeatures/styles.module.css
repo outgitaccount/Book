@@ -1,0 +1,79 @@
+/* Section wrapper */
+.features {
+  padding: 4rem 1rem;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Full width so cards never wrap early */
+.fullWidth {
+  width: 100%;
+  max-width: 1600px;   /* Much wider than Docusaurus container */
+  margin: 0 auto;
+}
+
+/* Clean 3-column grid that adapts */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* always 3 on desktop */
+  gap: 2rem;
+}
+
+/* Tablet view → 2 cards */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile view → 1 card */
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+/* Modern card */
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  padding: 2rem;
+  border-radius: 16px;
+
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Icon styling */
+.icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--ifm-color-primary-lightest);
+  text-shadow: 0 0 12px rgba(59, 223, 255, 0.5);
+}
+
+/* Title */
+.cardTitle {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+/* Description */
+.cardDescription {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #c9d1d9;
+}
